@@ -29,3 +29,21 @@
 .mission-tab-panel{min-width:0}
 @media(max-width:350px){.mission-tabs{gap:6px}.mission-tab-count{font-size:20px}.mission-tab-label{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.mission-tab{transition:none}}
+
+/* 29-6: 로그인 후 상단 인사말·포인트 및 미션 제목 한 줄 배치 */
+header:has(#logout:not([hidden])){padding:9px 5%;min-height:48px}
+header:has(#logout:not([hidden])) #logout{padding:7px 12px;font-size:13px}
+main:has(#home:not([hidden])){padding-top:12px}
+.home-summary{display:flex;justify-content:space-between;align-items:center;gap:8px;min-width:0;margin:0 0 12px}
+.home-summary #greeting{margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:clamp(13px,4.1vw,21px);line-height:1.4;letter-spacing:-.6px}
+.home-summary #balance{margin:0;flex:0 0 auto;white-space:nowrap;max-width:54%;overflow-wrap:anywhere;padding:7px 10px;font-size:clamp(12px,3.3vw,15px);border-radius:14px;line-height:1.3;font-variant-numeric:tabular-nums}
+.mission-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 10px}
+#missionPage .mission-heading h2{margin:0;font-size:21px;line-height:1.35;letter-spacing:-.6px}
+.mission-heading #missionBack{flex-shrink:0;white-space:nowrap;font-size:13px;padding:8px 12px;min-height:36px}
+#missionPage #missionNotice:empty{display:none}
+@media(max-width:380px){
+ main:has(#home:not([hidden])){padding-left:12px;padding-right:12px}
+ .home-summary{gap:6px}
+ .home-summary #balance{padding:6px 8px;white-space:normal;text-align:right}
+ #missionPage .mission-heading h2{font-size:19px}
+}
