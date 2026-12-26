@@ -1,4 +1,4 @@
-export function setupMissions({rpc,getContext,getActive,getFamilyId,refreshBalance}){
+export function setupMissions({rpc,getContext,getActive,getFamilyId,refreshBalance,renderDailyReward}){
  const $=id=>document.getElementById(id),page=$('missionPage'),list=$('missionList'),date=$('missionDate'),notice=$('missionNotice');
  let seq=0,busy=false,activeTab="required",lastMember=null,lastDate=null,selectedDate=null,followToday=true,lastToday=null;
  const dateFormat=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'});
@@ -55,6 +55,7 @@ export function setupMissions({rpc,getContext,getActive,getFamilyId,refreshBalan
     const congrats=node('p','🎉 필수 미션 모두 완료! 정말 잘했어요!','mission-all-clear');congrats.setAttribute('role','status');prog.append(congrats);
    }
    list.append(panels.required,panels.optional);selectTab(activeTab);
+   if(current&&renderDailyReward){void renderDailyReward(prog,{family:f,member,isCurrent:current,stillCurrent:()=>ticket===seq&&!page.hidden&&d===today()});}
    if(!relevant.some(m=>m.is_required))panels.required.append(node('p','오늘의 필수 미션이 없어요.','mission-empty'));
    if(!relevant.some(m=>!m.is_required))panels.optional.append(node('p','오늘의 선택 미션이 없어요.','mission-empty'));
    notice.textContent='';
