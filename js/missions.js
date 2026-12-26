@@ -1,14 +1,15 @@
 export function setupMissions({rpc,getContext,getActive,getFamilyId,refreshBalance}){
  const $=id=>document.getElementById(id),page=$('missionPage'),list=$('missionList'),date=$('missionDate'),notice=$('missionNotice');
- let seq=0,busy=false;
+ let seq=0,busy=false,activeTab="required",lastMember=null,lastDate=null;
  const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
  const mid=m=>m.member_id??m.id;
  const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
- const close=()=>{seq++;page.hidden=true;$('modules').hidden=false;notice.textContent='';list.replaceChildren();};
+ const close=()=>{seq++;activeTab='required';lastMember=null;lastDate=null;page.hidden=true;$('modules').hidden=false;notice.textContent='';list.replaceChildren();};
  const errorText=e=>{const m=String(e?.message??'');if(m.includes('PLAN_CANNOT_BE_EMPTY'))return '이미 계획을 등록했으니 한 가지 이상 남겨 주세요.';if(m.includes('STUDY_PLAN_REQUIRED'))return '먼저 오늘의 공부계획을 저장해 주세요.';if(m.includes('STUDY_PLAN_INCOMPLETE'))return '공부계획을 저장하고 모든 항목을 완료해 주세요.';if(m.includes('PLAN_CHANGED_RELOAD'))return '다른 기기에서 계획이 변경되었어요. 화면을 다시 열어 주세요.';if(m.includes('PLAN_LOCKED'))return '이미 완료 처리한 계획은 수정할 수 없어요.';if(m.includes('MISSION_EXEMPT'))return '오늘은 면제된 미션이에요.';return '처리하지 못했어요. 잠시 후 다시 시도해 주세요.';};
  const refresh=async()=>{
   if(page.hidden||!getActive())return;
   const ticket=++seq,f=getFamilyId(),member=mid(getActive()),d=date.value,current=d===today();
+  if(member!==lastMember||d!==lastDate){activeTab='required';lastMember=member;lastDate=d;}
   const people=getContext().members.filter(p=>p.is_active!==false);
   notice.textContent='불러오는 중…';list.replaceChildren();$('missionProgress').replaceChildren();$('missionNext').disabled=d>=today();
   try{
@@ -20,11 +21,40 @@ export function setupMissions({rpc,getContext,getActive,getFamilyId,refreshBalan
     await Promise.all(people.filter(p=>mid(p)!==member).map(async p=>{const rows=await rpc('get_daily_missions',{p_family_id:f,p_member_id:mid(p),p_date:d});if(!Array.isArray(rows))throw Error('INVALID_MISSIONS');groupRows.set(mid(p),rows);}));
    }
    if(ticket!==seq)return;
-   const required=relevant.filter(m=>m.is_required&&!m.is_exempt);
+   const isExempt=m=>m.is_exempt||m.status==='EXEMPT';
+   const required=relevant.filter(m=>m.is_required&&!isExempt(m));
+   const optional=relevant.filter(m=>!m.is_required&&!isExempt(m));
    const done=required.filter(m=>m.status==='COMPLETED').length;
-   const prog=$('missionProgress');prog.append(node('strong',`필수 미션 완료 ${done} / ${required.length}`));
-   const bar=node('progress');bar.max=Math.max(1,required.length);bar.value=done;prog.append(bar);
-   notice.textContent='';if(!relevant.length)list.append(node('p','등록된 미션이 없어요.','mission-empty'));
+   const optionalDone=optional.filter(m=>m.status==='COMPLETED').length;
+   const prog=$('missionProgress'),tabs=node('div',null,'mission-tabs');
+   tabs.setAttribute('role','group');tabs.setAttribute('aria-label','미션 종류');
+   const panels={
+    required:node('section',null,'mission-tab-panel'),
+    optional:node('section',null,'mission-tab-panel')
+   };
+   const buttons={};
+   function selectTab(key){
+    activeTab=key;
+    for(const name of ['required','optional']){
+     buttons[name].setAttribute('aria-pressed',String(name===key));panels[name].hidden=name!==key;
+    }
+   }
+   for(const [key,label,n,total] of [['required','필수 미션',done,required.length],['optional','선택 미션',optionalDone,optional.length]]){
+    const b=node('button',null,'mission-tab mission-tab-'+key);b.type='button';b.id='mission-tab-'+key;
+    b.append(node('span',label,'mission-tab-label'),node('strong',`${n} / ${total}`,'mission-tab-count'));
+    b.setAttribute('aria-controls','mission-panel-'+key);
+    b.onclick=()=>selectTab(key);buttons[key]=b;tabs.append(b);
+    panels[key].id='mission-panel-'+key;panels[key].setAttribute('aria-labelledby',b.id);
+   }
+   prog.append(tabs);
+   const bar=node('progress');bar.max=Math.max(1,required.length);bar.value=done;bar.setAttribute('aria-label','필수 미션 진행률');prog.append(bar);
+   if(required.length>0&&done===required.length){
+    const congrats=node('p','🎉 필수 미션 모두 완료! 정말 잘했어요!','mission-all-clear');congrats.setAttribute('role','status');prog.append(congrats);
+   }
+   list.append(panels.required,panels.optional);selectTab(activeTab);
+   if(!relevant.some(m=>m.is_required))panels.required.append(node('p','오늘의 필수 미션이 없어요.','mission-empty'));
+   if(!relevant.some(m=>!m.is_required))panels.optional.append(node('p','오늘의 선택 미션이 없어요.','mission-empty'));
+   notice.textContent='';
    async function act(fn,msg='✨ 미션 기록이 반영되었어요!'){
     if(busy||ticket!==seq)return;busy=true;page.setAttribute('aria-busy','true');
     try{await fn();await refreshBalance();if(ticket===seq){await refresh();notice.textContent=msg;}}
@@ -32,19 +62,18 @@ export function setupMissions({rpc,getContext,getActive,getFamilyId,refreshBalan
     finally{busy=false;page.removeAttribute('aria-busy');}
    }
    const ordered=[...relevant].sort((a,b)=>Number(b.is_required)-Number(a.is_required)||(a.display_order??0)-(b.display_order??0));
-   let section=null;
    for(const m of ordered){
-    if(section!==m.is_required){section=m.is_required;list.append(node('h3',section?'필수 미션':'선택 미션'));}
+    const missionPanel=m.is_required?panels.required:panels.optional;
     const recorded=['COMPLETED','PENDING'].includes(m.status);
     const exempt=m.is_exempt||m.status==='EXEMPT';
     const card=node('article',null,'mission-card'),head=node('div',null,'mission-head');
     head.append(node('strong',m.title),node('span',`+${m.reward_points} ${getContext().settings?.currency_name??'P'}`,'mission-reward'));
     card.append(head,node('small',`${m.mission_type==='GROUP'?'공동':'개인'} 미션 · ${exempt?'오늘 면제':m.requires_approval?'승인 필요':'즉시 완료'}`));
     if(m.description)card.append(node('p',m.description));
-    if(exempt){card.append(node('p','오늘은 쉬어도 괜찮아요.','mission-done'));list.append(card);continue;}
+    if(exempt){card.append(node('p','오늘은 쉬어도 괜찮아요.','mission-done'));missionPanel.append(card);continue;}
     if(m.study_plan_for_mission_id){
      if(!recorded){card.append(node('p','아래 공부계획 실천하기에서 계획을 저장하면 자동 완료돼요.','mission-done'));
-      const b=node('button','공부계획으로 이동','mission-check');b.disabled=!current;b.onclick=()=>document.getElementById('today-study-plan')?.scrollIntoView({behavior:'smooth',block:'start'});card.append(b);}
+      const b=node('button','공부계획으로 이동','mission-check');b.disabled=!current;b.onclick=()=>{const target=$('today-study-plan');if(target){if(panels.required.contains(target))selectTab('required');else selectTab('optional');target.scrollIntoView({behavior:'smooth',block:'start'});}};card.append(b);}
     }else if(m.requires_study_plan){
      card.id='today-study-plan';
      const plan=await rpc('get_self_study_plan_29',{p_family_id:f,p_member_id:member,p_mission_id:m.mission_id,p_date:d});
@@ -80,7 +109,7 @@ export function setupMissions({rpc,getContext,getActive,getFamilyId,refreshBalan
      card.append(node('p',m.status==='PENDING'?'승인 대기 중':'✓ 완료했어요!','mission-done'));
      if(!m.study_plan_for_mission_id){const b=node('button','완료 취소','mission-cancel');b.disabled=!current;b.onclick=()=>{if(confirm('완료 기록을 취소할까요? 지급된 포인트는 회수될 수 있어요.'))act(()=>rpc('cancel_mission',{p_family_id:f,p_member_id:member,p_record_id:m.record_id}));};card.append(b);}
     }
-    list.append(card);
+    missionPanel.append(card);
    }
   }catch(e){if(ticket===seq)notice.textContent=errorText(e);}
  };
