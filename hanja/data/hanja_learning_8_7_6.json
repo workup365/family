@@ -1,1 +1,1575 @@
-
+{
+  "schemaVersion": 1,
+  "exam": "대한검정회",
+  "dailyNewCount": 3,
+  "paperWritingRepetitions": 10,
+  "grades": [
+    {
+      "grade": 8,
+      "newCount": 30,
+      "totalCount": 30
+    },
+    {
+      "grade": 7,
+      "newCount": 20,
+      "totalCount": 50
+    },
+    {
+      "grade": 6,
+      "newCount": 20,
+      "totalCount": 70
+    }
+  ],
+  "sources": [
+    "https://www.hanja.ne.kr/apply/info01.asp",
+    "https://hanja.study/8",
+    "https://hanjaro.myosu.app/kgh/7/",
+    "https://hanja.study/6",
+    "https://hanja.lab24.me/kta/guide/6/"
+  ],
+  "characters": [
+    {
+      "id": "U4E5D",
+      "hanja": "九",
+      "meaning": "아홉",
+      "reading": "구",
+      "grade": 8,
+      "strokes": 2,
+      "examples": [
+        {
+          "hanja": "九月",
+          "reading": "구월"
+        }
+      ],
+      "acceptedReadings": [
+        "구"
+      ],
+      "distractorIds": [
+        "U4E03",
+        "U4E8C",
+        "U4EBA"
+      ]
+    },
+    {
+      "id": "U91D1",
+      "hanja": "金",
+      "meaning": "쇠",
+      "reading": "금",
+      "grade": 8,
+      "strokes": 8,
+      "examples": [
+        {
+          "hanja": "金庫",
+          "reading": "금고"
+        }
+      ],
+      "acceptedReadings": [
+        "금"
+      ],
+      "distractorIds": [
+        "U6771",
+        "U9580",
+        "U5357"
+      ]
+    },
+    {
+      "id": "U5357",
+      "hanja": "南",
+      "meaning": "남녘",
+      "reading": "남",
+      "grade": 8,
+      "strokes": 9,
+      "examples": [
+        {
+          "hanja": "南北",
+          "reading": "남북"
+        }
+      ],
+      "acceptedReadings": [
+        "남"
+      ],
+      "distractorIds": [
+        "U6771",
+        "U91D1",
+        "U9580"
+      ]
+    },
+    {
+      "id": "U7537",
+      "hanja": "男",
+      "meaning": "사내",
+      "reading": "남",
+      "grade": 8,
+      "strokes": 7,
+      "examples": [
+        {
+          "hanja": "男女",
+          "reading": "남녀"
+        }
+      ],
+      "acceptedReadings": [
+        "남"
+      ],
+      "distractorIds": [
+        "U5F1F",
+        "U6771",
+        "U897F"
+      ]
+    },
+    {
+      "id": "U5973",
+      "hanja": "女",
+      "meaning": "계집",
+      "reading": "녀",
+      "grade": 8,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "女子",
+          "reading": "여자"
+        }
+      ],
+      "acceptedReadings": [
+        "녀",
+        "여"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U571F",
+        "U5B50"
+      ]
+    },
+    {
+      "id": "U6771",
+      "hanja": "東",
+      "meaning": "동녘",
+      "reading": "동",
+      "grade": 8,
+      "strokes": 8,
+      "examples": [
+        {
+          "hanja": "東西",
+          "reading": "동서"
+        }
+      ],
+      "acceptedReadings": [
+        "동"
+      ],
+      "distractorIds": [
+        "U91D1",
+        "U9580",
+        "U5357"
+      ]
+    },
+    {
+      "id": "U516D",
+      "hanja": "六",
+      "meaning": "여섯",
+      "reading": "륙",
+      "grade": 8,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "六月",
+          "reading": "유월"
+        }
+      ],
+      "acceptedReadings": [
+        "륙",
+        "육"
+      ],
+      "distractorIds": [
+        "U4E94",
+        "U65E5",
+        "U6708"
+      ]
+    },
+    {
+      "id": "U6BCD",
+      "hanja": "母",
+      "meaning": "어미",
+      "reading": "모",
+      "grade": 8,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "父母",
+          "reading": "부모"
+        }
+      ],
+      "acceptedReadings": [
+        "모"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U5317",
+        "U56DB"
+      ]
+    },
+    {
+      "id": "U6728",
+      "hanja": "木",
+      "meaning": "나무",
+      "reading": "목",
+      "grade": 8,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "木材",
+          "reading": "목재"
+        }
+      ],
+      "acceptedReadings": [
+        "목"
+      ],
+      "distractorIds": [
+        "U4E94",
+        "U516D",
+        "U65E5"
+      ]
+    },
+    {
+      "id": "U9580",
+      "hanja": "門",
+      "meaning": "문",
+      "reading": "문",
+      "grade": 8,
+      "strokes": 8,
+      "examples": [
+        {
+          "hanja": "正門",
+          "reading": "정문"
+        }
+      ],
+      "acceptedReadings": [
+        "문"
+      ],
+      "distractorIds": [
+        "U6771",
+        "U91D1",
+        "U5357"
+      ]
+    },
+    {
+      "id": "U7236",
+      "hanja": "父",
+      "meaning": "아비",
+      "reading": "부",
+      "grade": 8,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "父母",
+          "reading": "부모"
+        }
+      ],
+      "acceptedReadings": [
+        "부"
+      ],
+      "distractorIds": [
+        "U4E94",
+        "U516D",
+        "U65E5"
+      ]
+    },
+    {
+      "id": "U5317",
+      "hanja": "北",
+      "meaning": "북녘",
+      "reading": "북",
+      "grade": 8,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "南北",
+          "reading": "남북"
+        }
+      ],
+      "acceptedReadings": [
+        "북"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U56DB",
+        "U6BCD"
+      ]
+    },
+    {
+      "id": "U56DB",
+      "hanja": "四",
+      "meaning": "넉",
+      "reading": "사",
+      "grade": 8,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "四月",
+          "reading": "사월"
+        }
+      ],
+      "acceptedReadings": [
+        "사"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U5317",
+        "U6BCD"
+      ]
+    },
+    {
+      "id": "U4E09",
+      "hanja": "三",
+      "meaning": "석",
+      "reading": "삼",
+      "grade": 8,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "三月",
+          "reading": "삼월"
+        }
+      ],
+      "acceptedReadings": [
+        "삼"
+      ],
+      "distractorIds": [
+        "U571F",
+        "U5973",
+        "U5B50"
+      ]
+    },
+    {
+      "id": "U897F",
+      "hanja": "西",
+      "meaning": "서녘",
+      "reading": "서",
+      "grade": 8,
+      "strokes": 6,
+      "examples": [
+        {
+          "hanja": "東西",
+          "reading": "동서"
+        }
+      ],
+      "acceptedReadings": [
+        "서"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U5317",
+        "U56DB"
+      ]
+    },
+    {
+      "id": "U6C34",
+      "hanja": "水",
+      "meaning": "물",
+      "reading": "수",
+      "grade": 8,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "水道",
+          "reading": "수도"
+        }
+      ],
+      "acceptedReadings": [
+        "수"
+      ],
+      "distractorIds": [
+        "U4E94",
+        "U516D",
+        "U65E5"
+      ]
+    },
+    {
+      "id": "U5341",
+      "hanja": "十",
+      "meaning": "열",
+      "reading": "십",
+      "grade": 8,
+      "strokes": 2,
+      "examples": [
+        {
+          "hanja": "十月",
+          "reading": "시월"
+        }
+      ],
+      "acceptedReadings": [
+        "십"
+      ],
+      "distractorIds": [
+        "U4E03",
+        "U4E5D",
+        "U4E8C"
+      ]
+    },
+    {
+      "id": "U4E94",
+      "hanja": "五",
+      "meaning": "다섯",
+      "reading": "오",
+      "grade": 8,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "五月",
+          "reading": "오월"
+        }
+      ],
+      "acceptedReadings": [
+        "오"
+      ],
+      "distractorIds": [
+        "U516D",
+        "U65E5",
+        "U6708"
+      ]
+    },
+    {
+      "id": "U6708",
+      "hanja": "月",
+      "meaning": "달",
+      "reading": "월",
+      "grade": 8,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "月曜日",
+          "reading": "월요일"
+        }
+      ],
+      "acceptedReadings": [
+        "월"
+      ],
+      "distractorIds": [
+        "U4E94",
+        "U516D",
+        "U65E5"
+      ]
+    },
+    {
+      "id": "U4E8C",
+      "hanja": "二",
+      "meaning": "두",
+      "reading": "이",
+      "grade": 8,
+      "strokes": 2,
+      "examples": [
+        {
+          "hanja": "二月",
+          "reading": "이월"
+        }
+      ],
+      "acceptedReadings": [
+        "이"
+      ],
+      "distractorIds": [
+        "U4E03",
+        "U4E5D",
+        "U4EBA"
+      ]
+    },
+    {
+      "id": "U4EBA",
+      "hanja": "人",
+      "meaning": "사람",
+      "reading": "인",
+      "grade": 8,
+      "strokes": 2,
+      "examples": [
+        {
+          "hanja": "人口",
+          "reading": "인구"
+        }
+      ],
+      "acceptedReadings": [
+        "인"
+      ],
+      "distractorIds": [
+        "U4E03",
+        "U4E5D",
+        "U4E8C"
+      ]
+    },
+    {
+      "id": "U65E5",
+      "hanja": "日",
+      "meaning": "날",
+      "reading": "일",
+      "grade": 8,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "日記",
+          "reading": "일기"
+        }
+      ],
+      "acceptedReadings": [
+        "일"
+      ],
+      "distractorIds": [
+        "U4E94",
+        "U516D",
+        "U6708"
+      ]
+    },
+    {
+      "id": "U4E00",
+      "hanja": "一",
+      "meaning": "한",
+      "reading": "일",
+      "grade": 8,
+      "strokes": 1,
+      "examples": [
+        {
+          "hanja": "一月",
+          "reading": "일월"
+        }
+      ],
+      "acceptedReadings": [
+        "일"
+      ],
+      "distractorIds": [
+        "U4E03",
+        "U4E5D",
+        "U4E8C"
+      ]
+    },
+    {
+      "id": "U5B50",
+      "hanja": "子",
+      "meaning": "아들",
+      "reading": "자",
+      "grade": 8,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "子女",
+          "reading": "자녀"
+        }
+      ],
+      "acceptedReadings": [
+        "자"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U571F",
+        "U5973"
+      ]
+    },
+    {
+      "id": "U5F1F",
+      "hanja": "弟",
+      "meaning": "아우",
+      "reading": "제",
+      "grade": 8,
+      "strokes": 7,
+      "examples": [
+        {
+          "hanja": "兄弟",
+          "reading": "형제"
+        }
+      ],
+      "acceptedReadings": [
+        "제"
+      ],
+      "distractorIds": [
+        "U7537",
+        "U6771",
+        "U897F"
+      ]
+    },
+    {
+      "id": "U4E03",
+      "hanja": "七",
+      "meaning": "일곱",
+      "reading": "칠",
+      "grade": 8,
+      "strokes": 2,
+      "examples": [
+        {
+          "hanja": "七月",
+          "reading": "칠월"
+        }
+      ],
+      "acceptedReadings": [
+        "칠"
+      ],
+      "distractorIds": [
+        "U4E5D",
+        "U4E8C",
+        "U4EBA"
+      ]
+    },
+    {
+      "id": "U571F",
+      "hanja": "土",
+      "meaning": "흙",
+      "reading": "토",
+      "grade": 8,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "土地",
+          "reading": "토지"
+        }
+      ],
+      "acceptedReadings": [
+        "토"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U5973",
+        "U5B50"
+      ]
+    },
+    {
+      "id": "U516B",
+      "hanja": "八",
+      "meaning": "여덟",
+      "reading": "팔",
+      "grade": 8,
+      "strokes": 2,
+      "examples": [
+        {
+          "hanja": "八月",
+          "reading": "팔월"
+        }
+      ],
+      "acceptedReadings": [
+        "팔"
+      ],
+      "distractorIds": [
+        "U4E03",
+        "U4E5D",
+        "U4E8C"
+      ]
+    },
+    {
+      "id": "U5144",
+      "hanja": "兄",
+      "meaning": "형",
+      "reading": "형",
+      "grade": 8,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "兄弟",
+          "reading": "형제"
+        }
+      ],
+      "acceptedReadings": [
+        "형"
+      ],
+      "distractorIds": [
+        "U5317",
+        "U56DB",
+        "U6BCD"
+      ]
+    },
+    {
+      "id": "U706B",
+      "hanja": "火",
+      "meaning": "불",
+      "reading": "화",
+      "grade": 8,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "火山",
+          "reading": "화산"
+        }
+      ],
+      "acceptedReadings": [
+        "화"
+      ],
+      "distractorIds": [
+        "U4E94",
+        "U516D",
+        "U65E5"
+      ]
+    },
+    {
+      "id": "U6C5F",
+      "hanja": "江",
+      "meaning": "강",
+      "reading": "강",
+      "grade": 7,
+      "strokes": 6,
+      "examples": [
+        {
+          "hanja": "江山",
+          "reading": "강산"
+        }
+      ],
+      "acceptedReadings": [
+        "강"
+      ],
+      "distractorIds": [
+        "U5E74",
+        "U897F",
+        "U5144"
+      ]
+    },
+    {
+      "id": "U53E3",
+      "hanja": "口",
+      "meaning": "입",
+      "reading": "구",
+      "grade": 7,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "入口",
+          "reading": "입구"
+        }
+      ],
+      "acceptedReadings": [
+        "구"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U4E0A",
+        "U4E0B"
+      ]
+    },
+    {
+      "id": "U5167",
+      "hanja": "內",
+      "meaning": "안",
+      "reading": "내",
+      "grade": 7,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "內外",
+          "reading": "내외"
+        }
+      ],
+      "acceptedReadings": [
+        "내"
+      ],
+      "distractorIds": [
+        "U4E2D",
+        "U4E94",
+        "U516D"
+      ]
+    },
+    {
+      "id": "U5E74",
+      "hanja": "年",
+      "meaning": "해",
+      "reading": "년",
+      "grade": 7,
+      "strokes": 6,
+      "examples": [
+        {
+          "hanja": "學年",
+          "reading": "학년"
+        }
+      ],
+      "acceptedReadings": [
+        "년",
+        "연"
+      ],
+      "distractorIds": [
+        "U6C5F",
+        "U897F",
+        "U5144"
+      ]
+    },
+    {
+      "id": "U5927",
+      "hanja": "大",
+      "meaning": "큰",
+      "reading": "대",
+      "grade": 7,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "大小",
+          "reading": "대소"
+        }
+      ],
+      "acceptedReadings": [
+        "대"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U4E0A",
+        "U4E0B"
+      ]
+    },
+    {
+      "id": "U76EE",
+      "hanja": "目",
+      "meaning": "눈",
+      "reading": "목",
+      "grade": 7,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "目標",
+          "reading": "목표"
+        }
+      ],
+      "acceptedReadings": [
+        "목"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U51FA",
+        "U5317"
+      ]
+    },
+    {
+      "id": "U767D",
+      "hanja": "白",
+      "meaning": "흰",
+      "reading": "백",
+      "grade": 7,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "白色",
+          "reading": "백색"
+        }
+      ],
+      "acceptedReadings": [
+        "백"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U51FA",
+        "U5317"
+      ]
+    },
+    {
+      "id": "U5C71",
+      "hanja": "山",
+      "meaning": "메",
+      "reading": "산",
+      "grade": 7,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "火山",
+          "reading": "화산"
+        }
+      ],
+      "acceptedReadings": [
+        "산"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U4E0A",
+        "U4E0B"
+      ]
+    },
+    {
+      "id": "U4E0A",
+      "hanja": "上",
+      "meaning": "위",
+      "reading": "상",
+      "grade": 7,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "上下",
+          "reading": "상하"
+        }
+      ],
+      "acceptedReadings": [
+        "상"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U4E0B",
+        "U53E3"
+      ]
+    },
+    {
+      "id": "U5C0F",
+      "hanja": "小",
+      "meaning": "작을",
+      "reading": "소",
+      "grade": 7,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "大小",
+          "reading": "대소"
+        }
+      ],
+      "acceptedReadings": [
+        "소"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U4E0A",
+        "U4E0B"
+      ]
+    },
+    {
+      "id": "U624B",
+      "hanja": "手",
+      "meaning": "손",
+      "reading": "수",
+      "grade": 7,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "手足",
+          "reading": "수족"
+        }
+      ],
+      "acceptedReadings": [
+        "수"
+      ],
+      "distractorIds": [
+        "U4E2D",
+        "U4E94",
+        "U5167"
+      ]
+    },
+    {
+      "id": "U5916",
+      "hanja": "外",
+      "meaning": "바깥",
+      "reading": "외",
+      "grade": 7,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "內外",
+          "reading": "내외"
+        }
+      ],
+      "acceptedReadings": [
+        "외"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U51FA",
+        "U5317"
+      ]
+    },
+    {
+      "id": "U53F3",
+      "hanja": "右",
+      "meaning": "오른",
+      "reading": "우",
+      "grade": 7,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "左右",
+          "reading": "좌우"
+        }
+      ],
+      "acceptedReadings": [
+        "우"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U51FA",
+        "U5317"
+      ]
+    },
+    {
+      "id": "U5165",
+      "hanja": "入",
+      "meaning": "들",
+      "reading": "입",
+      "grade": 7,
+      "strokes": 2,
+      "examples": [
+        {
+          "hanja": "入口",
+          "reading": "입구"
+        }
+      ],
+      "acceptedReadings": [
+        "입"
+      ],
+      "distractorIds": [
+        "U4E03",
+        "U4E5D",
+        "U4E8C"
+      ]
+    },
+    {
+      "id": "U8DB3",
+      "hanja": "足",
+      "meaning": "발",
+      "reading": "족",
+      "grade": 7,
+      "strokes": 7,
+      "examples": [
+        {
+          "hanja": "手足",
+          "reading": "수족"
+        }
+      ],
+      "acceptedReadings": [
+        "족"
+      ],
+      "distractorIds": [
+        "U5F1F",
+        "U7537",
+        "U5E74"
+      ]
+    },
+    {
+      "id": "U5DE6",
+      "hanja": "左",
+      "meaning": "왼",
+      "reading": "좌",
+      "grade": 7,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "左右",
+          "reading": "좌우"
+        }
+      ],
+      "acceptedReadings": [
+        "좌"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U51FA",
+        "U5317"
+      ]
+    },
+    {
+      "id": "U4E2D",
+      "hanja": "中",
+      "meaning": "가운데",
+      "reading": "중",
+      "grade": 7,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "中心",
+          "reading": "중심"
+        }
+      ],
+      "acceptedReadings": [
+        "중"
+      ],
+      "distractorIds": [
+        "U4E94",
+        "U5167",
+        "U516D"
+      ]
+    },
+    {
+      "id": "U9751",
+      "hanja": "靑",
+      "meaning": "푸를",
+      "reading": "청",
+      "grade": 7,
+      "strokes": 8,
+      "examples": [
+        {
+          "hanja": "靑色",
+          "reading": "청색"
+        }
+      ],
+      "acceptedReadings": [
+        "청"
+      ],
+      "distractorIds": [
+        "U6771",
+        "U91D1",
+        "U9580"
+      ]
+    },
+    {
+      "id": "U51FA",
+      "hanja": "出",
+      "meaning": "날",
+      "reading": "출",
+      "grade": 7,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "出入",
+          "reading": "출입"
+        }
+      ],
+      "acceptedReadings": [
+        "출"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U5317",
+        "U53F3"
+      ]
+    },
+    {
+      "id": "U4E0B",
+      "hanja": "下",
+      "meaning": "아래",
+      "reading": "하",
+      "grade": 7,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "上下",
+          "reading": "상하"
+        }
+      ],
+      "acceptedReadings": [
+        "하"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U4E0A",
+        "U53E3"
+      ]
+    },
+    {
+      "id": "U72AC",
+      "hanja": "犬",
+      "meaning": "개",
+      "reading": "견",
+      "grade": 6,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "愛犬",
+          "reading": "애견"
+        }
+      ],
+      "acceptedReadings": [
+        "견"
+      ],
+      "distractorIds": [
+        "U4E2D",
+        "U4E94",
+        "U5167"
+      ]
+    },
+    {
+      "id": "U5DF1",
+      "hanja": "己",
+      "meaning": "몸",
+      "reading": "기",
+      "grade": 6,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "自己",
+          "reading": "자기"
+        }
+      ],
+      "acceptedReadings": [
+        "기"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U4E0A",
+        "U4E0B"
+      ]
+    },
+    {
+      "id": "U6797",
+      "hanja": "林",
+      "meaning": "수풀",
+      "reading": "림",
+      "grade": 6,
+      "strokes": 8,
+      "examples": [
+        {
+          "hanja": "山林",
+          "reading": "산림"
+        }
+      ],
+      "acceptedReadings": [
+        "림"
+      ],
+      "distractorIds": [
+        "U6771",
+        "U91D1",
+        "U9580"
+      ]
+    },
+    {
+      "id": "U99AC",
+      "hanja": "馬",
+      "meaning": "말",
+      "reading": "마",
+      "grade": 6,
+      "strokes": 10,
+      "examples": [
+        {
+          "hanja": "馬車",
+          "reading": "마차"
+        }
+      ],
+      "acceptedReadings": [
+        "마"
+      ],
+      "distractorIds": [
+        "U5357",
+        "U9B5A",
+        "U6771"
+      ]
+    },
+    {
+      "id": "U540D",
+      "hanja": "名",
+      "meaning": "이름",
+      "reading": "명",
+      "grade": 6,
+      "strokes": 6,
+      "examples": [
+        {
+          "hanja": "名字",
+          "reading": "명자"
+        }
+      ],
+      "acceptedReadings": [
+        "명"
+      ],
+      "distractorIds": [
+        "U5E74",
+        "U6C5F",
+        "U897F"
+      ]
+    },
+    {
+      "id": "U767E",
+      "hanja": "百",
+      "meaning": "일백",
+      "reading": "백",
+      "grade": 6,
+      "strokes": 6,
+      "examples": [
+        {
+          "hanja": "百年",
+          "reading": "백년"
+        }
+      ],
+      "acceptedReadings": [
+        "백"
+      ],
+      "distractorIds": [
+        "U5E74",
+        "U6C5F",
+        "U897F"
+      ]
+    },
+    {
+      "id": "U751F",
+      "hanja": "生",
+      "meaning": "날",
+      "reading": "생",
+      "grade": 6,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "生日",
+          "reading": "생일"
+        }
+      ],
+      "acceptedReadings": [
+        "생"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U51FA",
+        "U5317"
+      ]
+    },
+    {
+      "id": "U77F3",
+      "hanja": "石",
+      "meaning": "돌",
+      "reading": "석",
+      "grade": 6,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "石山",
+          "reading": "석산"
+        }
+      ],
+      "acceptedReadings": [
+        "석"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U51FA",
+        "U5317"
+      ]
+    },
+    {
+      "id": "U5148",
+      "hanja": "先",
+      "meaning": "먼저",
+      "reading": "선",
+      "grade": 6,
+      "strokes": 6,
+      "examples": [
+        {
+          "hanja": "先生",
+          "reading": "선생"
+        }
+      ],
+      "acceptedReadings": [
+        "선"
+      ],
+      "distractorIds": [
+        "U5E74",
+        "U6C5F",
+        "U897F"
+      ]
+    },
+    {
+      "id": "U59D3",
+      "hanja": "姓",
+      "meaning": "성씨",
+      "reading": "성",
+      "grade": 6,
+      "strokes": 8,
+      "examples": [
+        {
+          "hanja": "姓名",
+          "reading": "성명"
+        }
+      ],
+      "acceptedReadings": [
+        "성"
+      ],
+      "distractorIds": [
+        "U6771",
+        "U91D1",
+        "U9580"
+      ]
+    },
+    {
+      "id": "U5FC3",
+      "hanja": "心",
+      "meaning": "마음",
+      "reading": "심",
+      "grade": 6,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "中心",
+          "reading": "중심"
+        }
+      ],
+      "acceptedReadings": [
+        "심"
+      ],
+      "distractorIds": [
+        "U4E2D",
+        "U4E94",
+        "U5167"
+      ]
+    },
+    {
+      "id": "U7F8A",
+      "hanja": "羊",
+      "meaning": "양",
+      "reading": "양",
+      "grade": 6,
+      "strokes": 6,
+      "examples": [
+        {
+          "hanja": "山羊",
+          "reading": "산양"
+        }
+      ],
+      "acceptedReadings": [
+        "양"
+      ],
+      "distractorIds": [
+        "U5E74",
+        "U6C5F",
+        "U897F"
+      ]
+    },
+    {
+      "id": "U9B5A",
+      "hanja": "魚",
+      "meaning": "물고기",
+      "reading": "어",
+      "grade": 6,
+      "strokes": 11,
+      "examples": [
+        {
+          "hanja": "金魚",
+          "reading": "금어"
+        }
+      ],
+      "acceptedReadings": [
+        "어"
+      ],
+      "distractorIds": [
+        "U99AC",
+        "U5357",
+        "U6771"
+      ]
+    },
+    {
+      "id": "U7389",
+      "hanja": "玉",
+      "meaning": "구슬",
+      "reading": "옥",
+      "grade": 6,
+      "strokes": 5,
+      "examples": [
+        {
+          "hanja": "玉石",
+          "reading": "옥석"
+        }
+      ],
+      "acceptedReadings": [
+        "옥"
+      ],
+      "distractorIds": [
+        "U5144",
+        "U51FA",
+        "U5317"
+      ]
+    },
+    {
+      "id": "U725B",
+      "hanja": "牛",
+      "meaning": "소",
+      "reading": "우",
+      "grade": 6,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "牛乳",
+          "reading": "우유"
+        }
+      ],
+      "acceptedReadings": [
+        "우"
+      ],
+      "distractorIds": [
+        "U4E2D",
+        "U4E94",
+        "U5167"
+      ]
+    },
+    {
+      "id": "U8033",
+      "hanja": "耳",
+      "meaning": "귀",
+      "reading": "이",
+      "grade": 6,
+      "strokes": 6,
+      "examples": [
+        {
+          "hanja": "耳目",
+          "reading": "이목"
+        }
+      ],
+      "acceptedReadings": [
+        "이"
+      ],
+      "distractorIds": [
+        "U5E74",
+        "U6C5F",
+        "U897F"
+      ]
+    },
+    {
+      "id": "U5730",
+      "hanja": "地",
+      "meaning": "땅",
+      "reading": "지",
+      "grade": 6,
+      "strokes": 6,
+      "examples": [
+        {
+          "hanja": "地下",
+          "reading": "지하"
+        }
+      ],
+      "acceptedReadings": [
+        "지"
+      ],
+      "distractorIds": [
+        "U5E74",
+        "U6C5F",
+        "U897F"
+      ]
+    },
+    {
+      "id": "U5DDD",
+      "hanja": "川",
+      "meaning": "내",
+      "reading": "천",
+      "grade": 6,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "山川",
+          "reading": "산천"
+        }
+      ],
+      "acceptedReadings": [
+        "천"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U4E0A",
+        "U4E0B"
+      ]
+    },
+    {
+      "id": "U5343",
+      "hanja": "千",
+      "meaning": "일천",
+      "reading": "천",
+      "grade": 6,
+      "strokes": 3,
+      "examples": [
+        {
+          "hanja": "千年",
+          "reading": "천년"
+        }
+      ],
+      "acceptedReadings": [
+        "천"
+      ],
+      "distractorIds": [
+        "U4E09",
+        "U4E0A",
+        "U4E0B"
+      ]
+    },
+    {
+      "id": "U5929",
+      "hanja": "天",
+      "meaning": "하늘",
+      "reading": "천",
+      "grade": 6,
+      "strokes": 4,
+      "examples": [
+        {
+          "hanja": "天地",
+          "reading": "천지"
+        }
+      ],
+      "acceptedReadings": [
+        "천"
+      ],
+      "distractorIds": [
+        "U4E2D",
+        "U4E94",
+        "U5167"
+      ]
+    }
+  ]
+}
