@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JUMP MASTER | 이재준</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:radial-gradient(ellipse at top,#d9edf7,#172e42);font-family:system-ui,sans-serif;color:#fff;display:flex;justify-content:center;align-items:center;padding:12px;user-select:none}
+main{width:min(720px,100%);background:#142c3f;border-radius:19px;overflow:hidden;box-shadow:0 10px 28px #06172570}
+.stage{position:relative;overflow:hidden}canvas{display:block;width:100%;height:auto;background:#b0e4f7}
+.hud{position:absolute;inset:0 0 auto;z-index:1;padding:10px 15px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:linear-gradient(#11283de8,#11283cb9,transparent)}
+small{font-weight:800;letter-spacing:1px}.hearts{color:#ff7689;font-weight:900;font-size:clamp(16px,4vw,24px)}
+.progress{width:38%;max-width:190px;font-size:12px}.progress>div:first-child{display:flex;justify-content:space-between;margin-bottom:4px}.track{height:9px;border-radius:10px;background:#b9d1e54a;overflow:hidden}.track i{display:block;height:100%;background:#74eac3;width:0%;border-radius:10px}
+.overlay{position:absolute;inset:0;z-index:3;display:grid;place-items:center;background:linear-gradient(135deg,#0e2b42d9,#0b192bb0)}.menu{width:min(73%,310px);text-align:center;display:flex;flex-direction:column;gap:7px;padding:8px}
+h1{margin:0;font:900 clamp(30px,7vw,65px)/.92 system-ui;letter-spacing:-.055em;text-shadow:0 4px 0 #173650,0 9px 20px #091d36}h1 em{font-style:normal;color:#ffd36b}.kicker{font-size:12px;color:#d3f4fd;font-weight:700;letter-spacing:.05em}.message{font-size:13px;margin:5px 0;color:white}
+button{font-family:inherit;touch-action:manipulation;border:0;cursor:pointer;min-height:44px}button:focus-visible{outline:3px solid white;outline-offset:-3px}
+.mode{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;border-radius:11px;color:#172d42;font-size:15px;font-weight:850;background:linear-gradient(#ffe5a5,#ffc74f);box-shadow:0 3px 0 #b87820}.mode b{color:#a3452e}
+.controls{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:9px;padding:11px 12px 9px}.controls button{border-radius:12px;padding:7px;background:linear-gradient(#3c6079,#243d54);box-shadow:0 3px 0 #0a1e2d;color:#f5fbfe;display:grid;gap:1px;place-items:center}.controls button[data-act=jump]{background:linear-gradient(#ffe19a,#f8b848);color:#17324b;box-shadow:0 3px 0 #9c651d}.controls b{font-size:28px;line-height:1.05}.controls span{font-size:12px;font-weight:750}button:active{transform:translateY(2px)}
+.bottom{display:flex;justify-content:space-between;align-items:center;gap:5px;padding:0 12px 9px;font-size:11px;color:#b5cddc}.bottom button{font-size:11px;background:transparent;color:#eaf4fa;padding:0 5px}
+.count{position:absolute;inset:58px 0 0;display:grid;place-content:center;z-index:2;text-align:center;color:white;font-weight:900;text-shadow:0 4px 2px #20364c,0 0 20px #173b4c}.count strong{font-size:clamp(55px,16vw,110px);line-height:1}.count span{font-size:clamp(16px,4vw,25px)}
+.toast{position:absolute;top:24%;left:50%;transform:translateX(-50%);z-index:2;padding:7px 15px;border-radius:20px;background:#11293fe8;font-size:14px;font-weight:800;white-space:nowrap}[hidden]{display:none!important}
+@media(max-width:420px){body{padding:0;align-items:flex-start}main{border-radius:0}.menu{gap:5px}.mode{min-height:37px;padding:6px 12px}.kicker{font-size:11px}}
+@media(orientation:landscape) and (max-height:550px){body{padding:4px}main{width:min(100%,calc((100dvh - 112px)*1.25))}}
+</style>
+</head>
+<body>
+<main>
+<div class="stage"><canvas width="640" height="510" aria-label="입체 도로에서 달리는 점프마스터"></canvas>
+<div class="hud"><div><small>JUMP MASTER</small><div class="hearts">♥ ♥ ♥ ♥ ♥</div></div><div class="progress"><div><span>진행률</span><b>0%</b></div><div class="track"><i></i></div></div></div>
+<div class="overlay"><div class="menu"><span class="kicker">이재준 개발자의 첫 작품</span><h1>JUMP<br><em>MASTER</em></h1><p class="message">난이도를 선택하고 출발!</p><button class="mode" data-hp="5"><span>쉬움</span><b>♥ 5</b></button><button class="mode" data-hp="3"><span>노멀</span><b>♥ 3</b></button><button class="mode" data-hp="2"><span>하드</span><b>♥ 2</b></button></div></div>
+<div class="count" hidden></div><div class="toast" hidden></div></div>
+<div class="controls"><button data-act="left" aria-label="왼쪽 이동"><b>←</b><span>왼쪽</span></button><button data-act="jump" aria-label="점프"><b>↑</b><span>점프</span></button><button data-act="right" aria-label="오른쪽 이동"><b>→</b><span>오른쪽</span></button></div>
+<div class="bottom"><span>키보드 방향키도 가능</span><button class="pause">일시정지</button><button class="reset">처음으로</button></div>
+</main>
+<script>
+"use strict";
+const c=document.querySelector('canvas'),g=c.getContext('2d'),W=640,H=510,el=s=>document.querySelector(s);
+const overlay=el('.overlay'),countEl=el('.count'),toast=el('.toast'),message=el('.message');
+const original=[['tree','boost','boost'],['','hole','small'],['big','hole','ball'],['hole','','hole'],['ice','','stone'],['','small',''],['ball','','ice'],['','boost',''],['small','hole',''],['','hole','big'],['','','']];
+const part2=original.map(r=>r.slice());part2[4]=['','ice','stone'];part2[6]=['ball','ice',''];
+const part3=original.map(r=>r.slice());part3[5]=['small','ice',''];part3[6]=['ball','','ice'];
+const course=[...original,...part2,...part3];
+let state='menu',hp=5,initial=5,pos=-2.7,lane=1,laneVisual=1,jumpStart=-99,jumpLen=0,jumpType='',lastRow=-1,lastTime=0,clock=0,flash=0,toastUntil=0,runTime=0,pausedAt=0,beforePause='run';
+function project(x,y,z){let k=1/(1+Math.max(-1.13,z)*.32);return [320+x*183*k,136+277*k-y*110*k,k]}
+function polygon(points,color){g.beginPath();points.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.closePath();g.fillStyle=color;g.fill()}
+function line(points,color,width){g.beginPath();points.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.strokeStyle=color;g.lineWidth=width;g.lineJoin='round';g.lineCap='round';g.stroke()}
+function gradient(x,y,r,light,dark){const a=g.createRadialGradient(x-r*.35,y-r*.4,r*.08,x,y,r);a.addColorStop(0,light);a.addColorStop(1,dark);return a}
+function ellipse(x,y,rx,ry,col){if(rx<=0||ry<=0)return;g.fillStyle=col;g.beginPath();g.ellipse(x,y,rx,ry,0,0,Math.PI*2);g.fill()}
+function box(x,z,w,d,h,colors,base=0){
+const p=(xx,yy,zz)=>project(x+xx,base+yy,z+zz);
+const a=p(-w/2,0,-d/2),b=p(w/2,0,-d/2),cc=p(w/2,0,d/2),dd=p(-w/2,0,d/2),e=p(-w/2,h,-d/2),f=p(w/2,h,-d/2),j=p(w/2,h,d/2),k=p(-w/2,h,d/2);
+polygon([a,b,f,e],colors[0]);polygon([b,cc,j,f],colors[1]);polygon([dd,a,e,k],colors[1]);polygon([e,f,j,k],colors[2]);
+}
+function shadow(x,z,r=.32){const [xx,y,k]=project(x,0,z);ellipse(xx,y+2,r*180*k,r*40*k,'#152d3b60')}
+function tile(x,z,kind,i){let near=z-.5,far=z+.5;const p=(xx,zz)=>project(xx,0,zz);
+let a=p(x-.5,near),b=p(x+.5,near),cc=p(x+.5,far),d=p(x-.5,far);
+if(kind==='hole'){polygon([a,b,cc,d],'#263747');polygon([a,b,project(x+.5,-.28,near),project(x-.5,-.28,near)],'#452c24');polygon([d,cc,project(x+.5,-.28,far),project(x-.5,-.28,far)],'#152535');return}
+polygon([a,b,cc,d],kind==='ice'?'#85d7ee':i%2?'#545d66':'#5b646e');
+if(kind==='ice'){
+polygon([p(x-.44,near+.08),p(x+.44,near+.08),p(x+.44,far-.08),p(x-.44,far-.08)],'#b8edf7');
+line([p(x-.38,near+.13),p(x+.14,far-.1)],'#effcff',Math.max(1,3*a[2]));line([p(x-.05,near+.06),p(x+.36,far-.2)],'#dffaff',Math.max(1,2*a[2]));
+const [xx,yy,k]=project(x,0,z);g.font='bold '+Math.max(6,13*k)+'px system-ui';g.fillStyle='#246a86';g.textAlign='center';g.fillText('얼음',xx,yy);
+}
+for(let side of [-.5,.5]) if(Math.abs(x+side)<1.1&&i%2===0){polygon([p(x+side-.012,near+.13),p(x+side+.012,near+.13),p(x+side+.012,far-.1),p(x+side-.012,far-.1)],'#cbd3d6')}
+}
+function obstacle(x,z,o,i){
+const [xx,y,k]=project(x,0,z);if(o==='boost'){
+box(x,z,.77,.72,.12,['#b36e21','#87511a','#ffce56']);const p=(a,b)=>project(x+a,.13,z+b);
+polygon([p(-.25,-.11),p(0,.25),p(.25,-.11),p(.10,-.11),p(.10,-.30),p(-.10,-.30),p(-.10,-.11)],'#fff8cf');return}
+if(o==='big'||o==='small'){
+const h=o==='big'?1.32:.43;shadow(x,z,.4);
+box(x-.37,z,.12,.24,h,['#ac6737','#754326','#e1a767']);
+box(x+.37,z,.12,.24,h,['#ac6737','#754326','#e1a767']);
+box(x,z,.87,.26,.17,['#c68743','#85502d','#f0c280'],h-.12);return}
+if(o==='ball'){
+shadow(x,z,.28);const r=35*k,cy=y-r;ellipse(xx,cy,r,r,gradient(xx,cy,r,'#f8ffff','#3997c3'));g.save();g.translate(xx,cy);g.rotate((pos-i)*3.8);line([[-r*.65,-r*.28],[-r*.2,-r*.46],[r*.25,-r*.1],[r*.5,-r*.24]],'#ecfbff',Math.max(1,2.2*k));line([[-r*.36,r*.55],[r*.05,r*.17],[r*.54,r*.42]],'#bbf1ff',Math.max(1,2*k));g.restore();ellipse(xx-r*.32,cy-r*.36,r*.19,r*.1,'#fff9');return
+}
+if(o==='stone'){shadow(x,z,.29);polygon([[xx-34*k,y],[xx-28*k,y-21*k],[xx-5*k,y-39*k],[xx+23*k,y-25*k],[xx+36*k,y-5*k],[xx+14*k,y+3*k]],'#717d8b');polygon([[xx-28*k,y-21*k],[xx-5*k,y-39*k],[xx+23*k,y-25*k],[xx+4*k,y-18*k]],'#a7b4bd');polygon([[xx+4*k,y-18*k],[xx+23*k,y-25*k],[xx+36*k,y-5*k],[xx+14*k,y+3*k]],'#4b5965');return}
+if(o==='tree'){shadow(x,z,.35);box(x,z,.13,.13,.6,['#93603d','#633b27','#d2a374']);for(let n=0;n<3;n++){let a=y-(.25+n*.25)*110*k,rr=(40-n*7)*k;polygon([[xx-rr,a],[xx,a-64*k],[xx+rr,a]],'#367a49');polygon([[xx,a-64*k],[xx+rr,a],[xx,a]],'#20593b');polygon([[xx-rr,a],[xx,a-64*k],[xx,a]],'#68a75c')} }
+}
+function drawScenery(){
+let sky=g.createLinearGradient(0,0,0,280);sky.addColorStop(0,'#74b8e9');sky.addColorStop(.62,'#d3eff6');sky.addColorStop(1,'#f7e8c2');g.fillStyle=sky;g.fillRect(0,0,W,H);
+ellipse(490,99,29,29,'#fff1b1');
+for(let i=0;i<5;i++){let x=55+i*145;ellipse(x,91+(i%2)*13,35,10,'#ffffffb0');ellipse(x+18,84+(i%2)*13,26,13,'#ffffffb0')}
+polygon([[0,177],[0,127],[103,72],[188,132],[267,102],[348,153],[464,83],[640,132],[640,230]],'#80aca6');
+polygon([[0,202],[0,160],[130,110],[227,171],[369,104],[504,159],[640,124],[640,250]],'#5d937a');
+let grass=g.createLinearGradient(0,135,0,H);grass.addColorStop(0,'#83b56b');grass.addColorStop(1,'#477d49');g.fillStyle=grass;g.fillRect(0,136,W,H-136);
+for(let i=Math.floor(pos+16);i>=Math.floor(pos-1);i--){let z=i-pos;for(let s of [-1,1]){
+let [x,y,k]=project(s*(2.08+((i%3+3)%3)*.19),0,z);
+if(i%2===0&&z>-.8){ellipse(x,y,28*k,9*k,'#284c334b');g.fillStyle='#876144';g.fillRect(x-4*k,y-43*k,8*k,43*k);let a=gradient(x,y-47*k,32*k,'#a0ce78','#317348');ellipse(x,y-46*k,27*k,38*k,a)}
+}}
+let a=project(-1.57,0,-1.05),b=project(1.57,0,-1.05),d=project(-1.57,0,35),f=project(1.57,0,35);polygon([a,b,f,d],'#353f47');
+}
+function getHeight(){if(!jumpLen)return 0;let t=(pos-jumpStart)/jumpLen;return t>=0&&t<1?Math.sin(Math.PI*t)*(jumpType==='super'?1.8:1.01):0}
+function character(){
+let h=getHeight(),[x,y,k]=project(laneVisual-1,0,0);shadow(laneVisual-1,0,.27);
+if(flash>0&&Math.floor(flash*18)%2===0)return;
+let bob=state==='run'&&h===0?Math.sin(runTime*18)*3:0;y-=h*110*k+bob;
+g.save();g.translate(x,y);const swing=state==='run'&&h===0?Math.sin(runTime*15)*10:3;
+function limb(x1,y1,x2,y2,width,col){line([[x1,y1],[x2,y2]],col,width)}
+for(let s of [-1,1]){
+let dy=s*swing;
+limb(s*11,-40,s*15,-18+dy,19,'#243e67');limb(s*15,-18+dy,s*15,-4+dy,17,'#385b8c');
+ellipse(s*15,-19+dy,5,5,'#e8ac83');
+ellipse(s*15,-3+dy,13,7,'#1d3045');line([[s*15-7,-1+dy],[s*15+8,-1+dy]],'#c7dce6',2);
+limb(s*20,-77,s*29,-50-dy*.5,13,'#d4e4ec');ellipse(s*29,-48-dy*.5,6,7,'#d4976b');
+}
+let shirt=g.createLinearGradient(-24,0,24,0);shirt.addColorStop(0,'#b1c8d6');shirt.addColorStop(.42,'#fcfcf1');shirt.addColorStop(1,'#9aafbd');polygon([[-18,-88],[18,-88],[24,-42],[-24,-42]],shirt);
+polygon([[-12,-88],[0,-79],[12,-88],[8,-74],[0,-79],[-8,-74]],'#fff');
+polygon([[0,-79],[-5,-74],[-4,-53],[0,-48],[4,-53],[5,-74]],'#b84044');
+for(let j=0;j<3;j++)line([[-3,-72+j*6],[3,-69+j*6]],'#ffcd8b',2);
+ellipse(0,-104,19,20,gradient(0,-104,20,'#ffe2ac','#c7825b'));
+ellipse(0,-115,19,11,'#51362c');ellipse(-8,-105,2.3,2.8,'#2b2e38');ellipse(8,-105,2.3,2.8,'#2b2e38');line([[-4,-96],[0,-94],[4,-96]],'#a55b4e',1.6);
+g.restore()
+}
+function draw(){drawScenery();for(let i=Math.floor(pos+21);i>=Math.floor(pos-1);i--){let z=i-pos;if(z< -1.05)continue;let row=course[i]||['','',''];for(let l=0;l<3;l++)tile(l-1,z,row[l],i)}
+for(let i=Math.floor(pos+20);i>=Math.max(0,Math.floor(pos-1));i--){if(i>=course.length||i-pos<-.72)continue;for(let l=0;l<3;l++)obstacle(l-1,i-pos,course[i][l],i)}
+character()}
+function hud(){el('.hearts').textContent='♥ '.repeat(Math.max(0,hp))+'♡ '.repeat(Math.max(0,initial-hp));let p=Math.max(0,Math.min(100,Math.floor((pos+2.7)/(course.length+2.7)*100)));el('.progress b').textContent=p+'%';el('.track i').style.width=p+'%'}
+function notify(s){toast.textContent=s;toast.hidden=false;toastUntil=performance.now()+950}
+function start(h){hp=initial=h;pos=-2.7;lane=laneVisual=1;lastRow=-1;jumpLen=0;jumpType='';flash=0;toast.hidden=true;runTime=0;clock=performance.now();state='count';overlay.hidden=true;countEl.hidden=false;el('.pause').textContent='일시정지';hud()}
+function reset(){state='menu';pos=-2.7;jumpLen=0;lane=laneVisual=1;hp=initial;flash=0;countEl.hidden=true;toast.hidden=true;overlay.hidden=false;message.textContent='난이도를 선택하고 출발!';el('.pause').textContent='일시정지';hud();draw()}
+function end(win){state='end';if(win){pos=course.length;hud()}overlay.hidden=false;countEl.hidden=true;message.textContent=win?'🏆 성공! 하트 '+hp+'개가 남았어요.':'하트를 모두 잃었어요. 다시 도전!'}
+function action(a){if(state!=='run')return;if(a==='left')lane=Math.max(0,lane-1);if(a==='right')lane=Math.min(2,lane+1);if(a==='jump'&&(!jumpLen||pos-jumpStart>=jumpLen)){jumpStart=pos;jumpLen=1.40;jumpType='normal'}}
+function collide(i){const o=course[i][lane],height=getHeight();let damage=false;if(o==='boost'){jumpStart=pos;jumpLen=2.85;jumpType='super';notify('슈퍼점프!');return}
+if(o==='ice')damage=true;
+if(o==='hole'){const twice=(course[i-1]?.[lane]==='hole'||course[i+1]?.[lane]==='hole');damage=height<.27||(twice&&jumpType!=='super')}
+if(['small','stone','ball','tree'].includes(o))damage=height<(o==='tree'?.8:.42);
+if(o==='big')damage=height>.15&&height<1.45;
+if(damage){hp--;flash=.55;notify(o==='ice'?'미끄러졌어! ♥ −1':'앗! 하트 −1');if(hp<=0)end(false)}
+}
+function loop(t){let dt=Math.min(.05,Math.max(0,(t-lastTime)/1000));lastTime=t;
+if(state==='count'){let n=Math.ceil(5-(t-clock)/1000);if(n>0){countEl.innerHTML='<span>달리기 준비!</span><strong>'+n+'</strong>'}else{state='run';countEl.hidden=true;notify('땅! 출발!')}}
+if(state==='run'){pos+=dt*1.08;runTime+=dt;laneVisual+=(lane-laneVisual)*Math.min(1,dt*15);flash=Math.max(0,flash-dt);let i=Math.floor(pos);while(lastRow<i&&lastRow<course.length-1&&state==='run'){lastRow++;if(lastRow>=0)collide(lastRow)}if(pos-jumpStart>=jumpLen){jumpLen=0;jumpType=''}if(pos>=course.length&&state==='run')end(true);hud()}
+if(t>toastUntil)toast.hidden=true;draw();requestAnimationFrame(loop)}
+document.querySelectorAll('[data-hp]').forEach(b=>b.addEventListener('click',()=>start(Number(b.dataset.hp))));
+document.querySelectorAll('[data-act]').forEach(b=>b.addEventListener('click',()=>action(b.dataset.act)));
+el('.reset').addEventListener('click',reset);
+el('.pause').addEventListener('click',()=>{if(state==='run'||state==='count'){beforePause=state;pausedAt=performance.now();state='pause';el('.pause').textContent='계속하기';countEl.innerHTML='<span>잠깐 쉬어요!</span>';countEl.hidden=false}else if(state==='pause'){if(beforePause==='count')clock+=performance.now()-pausedAt;state=beforePause;el('.pause').textContent='일시정지';countEl.hidden=state==='run'}});
+document.addEventListener('keydown',e=>{const map={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'jump',' ':'jump'};if(map[e.key]&&state==='run'){e.preventDefault();if(!e.repeat)action(map[e.key])}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&(state==='run'||state==='count'))el('.pause').click()});
+hud();draw();requestAnimationFrame(loop);
+</script>
+</body></html>
