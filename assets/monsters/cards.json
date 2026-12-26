@@ -1,0 +1,597 @@
+[
+  {
+    "id": "001",
+    "name": "호박몽",
+    "rarity": "N",
+    "element": "자연",
+    "evolution": null,
+    "evolution_total": null,
+    "attack": 85,
+    "defense": 55,
+    "hp": 460,
+    "speed": 100,
+    "skills": [
+      "호박 방패",
+      "덩굴 휘감기"
+    ],
+    "image": "assets/monsters/001.webp"
+  },
+  {
+    "id": "002",
+    "name": "마법사자",
+    "rarity": "SR",
+    "element": "빛",
+    "evolution": null,
+    "evolution_total": null,
+    "attack": 435,
+    "defense": 305,
+    "hp": 1990,
+    "speed": 405,
+    "skills": [
+      "별빛 포효",
+      "마법 보호막"
+    ],
+    "image": "assets/monsters/002.webp"
+  },
+  {
+    "id": "003",
+    "name": "이끼 블록",
+    "rarity": "R",
+    "element": "대지",
+    "evolution": null,
+    "evolution_total": null,
+    "attack": 220,
+    "defense": 145,
+    "hp": 960,
+    "speed": 220,
+    "skills": [
+      "바위 돌진",
+      "이끼 방벽"
+    ],
+    "image": "assets/monsters/003.webp"
+  },
+  {
+    "id": "004",
+    "name": "초록 블록",
+    "rarity": "R",
+    "element": "대지",
+    "evolution": null,
+    "evolution_total": null,
+    "attack": 235,
+    "defense": 165,
+    "hp": 940,
+    "speed": 235,
+    "skills": [
+      "대지 충격",
+      "바위 방어"
+    ],
+    "image": "assets/monsters/004.webp"
+  },
+  {
+    "id": "005",
+    "name": "해바라기거북",
+    "rarity": "N",
+    "element": "자연",
+    "evolution": 1,
+    "evolution_total": 3,
+    "attack": 85,
+    "defense": 50,
+    "hp": 460,
+    "speed": 95,
+    "skills": [
+      "햇살 충전",
+      "꽃잎 회전"
+    ],
+    "image": "assets/monsters/005.webp"
+  },
+  {
+    "id": "006",
+    "name": "해바라기달팽이",
+    "rarity": "R",
+    "element": "자연",
+    "evolution": 2,
+    "evolution_total": 3,
+    "attack": 235,
+    "defense": 165,
+    "hp": 940,
+    "speed": 235,
+    "skills": [
+      "햇살 충전",
+      "꽃잎 회전"
+    ],
+    "image": "assets/monsters/006.webp"
+  },
+  {
+    "id": "007",
+    "name": "태양꽃 기계왕",
+    "rarity": "SSR",
+    "element": "자연",
+    "evolution": 3,
+    "evolution_total": 3,
+    "attack": 675,
+    "defense": 465,
+    "hp": 3510,
+    "speed": 615,
+    "skills": [
+      "햇살 충전",
+      "꽃잎 회전"
+    ],
+    "image": "assets/monsters/007.webp"
+  },
+  {
+    "id": "008",
+    "name": "박문서알",
+    "rarity": "N",
+    "element": "지혜",
+    "evolution": 1,
+    "evolution_total": 2,
+    "attack": 100,
+    "defense": 65,
+    "hp": 440,
+    "speed": 115,
+    "skills": [
+      "마법의 페이지",
+      "지식의 방패"
+    ],
+    "image": "assets/monsters/008.webp"
+  },
+  {
+    "id": "009",
+    "name": "책더미몬",
+    "rarity": "R",
+    "element": "지혜",
+    "evolution": 2,
+    "evolution_total": 2,
+    "attack": 215,
+    "defense": 145,
+    "hp": 960,
+    "speed": 215,
+    "skills": [
+      "마법의 페이지",
+      "지식의 방패"
+    ],
+    "image": "assets/monsters/009.webp"
+  },
+  {
+    "id": "010",
+    "name": "책다니봄",
+    "rarity": "SR",
+    "element": "지혜",
+    "evolution": null,
+    "evolution_total": null,
+    "attack": 435,
+    "defense": 300,
+    "hp": 1990,
+    "speed": 400,
+    "skills": [
+      "책의 폭풍",
+      "지혜의 힘"
+    ],
+    "image": "assets/monsters/010.webp"
+  },
+  {
+    "id": "011",
+    "name": "체리몽",
+    "rarity": "N",
+    "element": "자연",
+    "evolution": 1,
+    "evolution_total": 3,
+    "attack": 80,
+    "defense": 50,
+    "hp": 460,
+    "speed": 95,
+    "skills": [
+      "달콤한 씨앗",
+      "체리 점프"
+    ],
+    "image": "assets/monsters/011.webp"
+  },
+  {
+    "id": "012",
+    "name": "날개체리",
+    "rarity": "R",
+    "element": "자연",
+    "evolution": 2,
+    "evolution_total": 3,
+    "attack": 230,
+    "defense": 160,
+    "hp": 940,
+    "speed": 230,
+    "skills": [
+      "달콤한 씨앗",
+      "체리 점프"
+    ],
+    "image": "assets/monsters/012.webp"
+  },
+  {
+    "id": "013",
+    "name": "체리파워",
+    "rarity": "SR",
+    "element": "자연",
+    "evolution": 3,
+    "evolution_total": 3,
+    "attack": 415,
+    "defense": 315,
+    "hp": 2010,
+    "speed": 385,
+    "skills": [
+      "달콤한 씨앗",
+      "체리 점프"
+    ],
+    "image": "assets/monsters/013.webp"
+  },
+  {
+    "id": "014",
+    "name": "빛씨앗",
+    "rarity": "N",
+    "element": "빛",
+    "evolution": 1,
+    "evolution_total": 3,
+    "attack": 95,
+    "defense": 65,
+    "hp": 440,
+    "speed": 110,
+    "skills": [
+      "빛 충전",
+      "황금 섬광"
+    ],
+    "image": "assets/monsters/014.webp"
+  },
+  {
+    "id": "015",
+    "name": "빛열매",
+    "rarity": "SR",
+    "element": "빛",
+    "evolution": 2,
+    "evolution_total": 3,
+    "attack": 415,
+    "defense": 315,
+    "hp": 2000,
+    "speed": 380,
+    "skills": [
+      "빛 충전",
+      "황금 섬광"
+    ],
+    "image": "assets/monsters/015.webp"
+  },
+  {
+    "id": "016",
+    "name": "황금빛나무",
+    "rarity": "SSR",
+    "element": "빛",
+    "evolution": 3,
+    "evolution_total": 3,
+    "attack": 690,
+    "defense": 480,
+    "hp": 3490,
+    "speed": 630,
+    "skills": [
+      "빛 충전",
+      "황금 섬광"
+    ],
+    "image": "assets/monsters/016.webp"
+  },
+  {
+    "id": "017",
+    "name": "황금빛 용",
+    "rarity": "UR",
+    "element": "빛",
+    "evolution": null,
+    "evolution_total": null,
+    "attack": 940,
+    "defense": 735,
+    "hp": 5200,
+    "speed": 840,
+    "skills": [
+      "태양의 구슬",
+      "용의 섬광"
+    ],
+    "image": "assets/monsters/017.webp"
+  },
+  {
+    "id": "018",
+    "name": "빛의꼬마",
+    "rarity": "N",
+    "element": "빛",
+    "evolution": 1,
+    "evolution_total": 5,
+    "attack": 95,
+    "defense": 60,
+    "hp": 440,
+    "speed": 110,
+    "skills": [
+      "빛의 검",
+      "수호의 날개"
+    ],
+    "image": "assets/monsters/018.webp"
+  },
+  {
+    "id": "019",
+    "name": "빛의기사",
+    "rarity": "R",
+    "element": "빛",
+    "evolution": 2,
+    "evolution_total": 5,
+    "attack": 210,
+    "defense": 175,
+    "hp": 950,
+    "speed": 210,
+    "skills": [
+      "빛의 검",
+      "수호의 날개"
+    ],
+    "image": "assets/monsters/019.webp"
+  },
+  {
+    "id": "020",
+    "name": "황금기사",
+    "rarity": "SR",
+    "element": "빛",
+    "evolution": 3,
+    "evolution_total": 5,
+    "attack": 430,
+    "defense": 295,
+    "hp": 1980,
+    "speed": 395,
+    "skills": [
+      "빛의 검",
+      "수호의 날개"
+    ],
+    "image": "assets/monsters/020.webp"
+  },
+  {
+    "id": "021",
+    "name": "쌍검기사",
+    "rarity": "SSR",
+    "element": "빛",
+    "evolution": 4,
+    "evolution_total": 5,
+    "attack": 670,
+    "defense": 495,
+    "hp": 3500,
+    "speed": 610,
+    "skills": [
+      "빛의 검",
+      "수호의 날개"
+    ],
+    "image": "assets/monsters/021.webp"
+  },
+  {
+    "id": "022",
+    "name": "천검의왕",
+    "rarity": "UR",
+    "element": "빛",
+    "evolution": 5,
+    "evolution_total": 5,
+    "attack": 955,
+    "defense": 715,
+    "hp": 5180,
+    "speed": 855,
+    "skills": [
+      "빛의 검",
+      "수호의 날개"
+    ],
+    "image": "assets/monsters/022.webp"
+  },
+  {
+    "id": "023",
+    "name": "물방울친구들",
+    "rarity": "N",
+    "element": "물",
+    "evolution": 1,
+    "evolution_total": 5,
+    "attack": 75,
+    "defense": 75,
+    "hp": 450,
+    "speed": 90,
+    "skills": [
+      "파도 소환",
+      "해류의 보호막"
+    ],
+    "image": "assets/monsters/023.webp"
+  },
+  {
+    "id": "024",
+    "name": "물방울선장",
+    "rarity": "R",
+    "element": "물",
+    "evolution": 2,
+    "evolution_total": 5,
+    "attack": 225,
+    "defense": 155,
+    "hp": 970,
+    "speed": 225,
+    "skills": [
+      "파도 소환",
+      "해류의 보호막"
+    ],
+    "image": "assets/monsters/024.webp"
+  },
+  {
+    "id": "025",
+    "name": "파도항해선",
+    "rarity": "SR",
+    "element": "물",
+    "evolution": 3,
+    "evolution_total": 5,
+    "attack": 410,
+    "defense": 310,
+    "hp": 2000,
+    "speed": 375,
+    "skills": [
+      "파도 소환",
+      "해류의 보호막"
+    ],
+    "image": "assets/monsters/025.webp"
+  },
+  {
+    "id": "026",
+    "name": "소용돌이함대",
+    "rarity": "SSR",
+    "element": "물",
+    "evolution": 4,
+    "evolution_total": 5,
+    "attack": 685,
+    "defense": 475,
+    "hp": 3520,
+    "speed": 625,
+    "skills": [
+      "파도 소환",
+      "해류의 보호막"
+    ],
+    "image": "assets/monsters/026.webp"
+  },
+  {
+    "id": "027",
+    "name": "바다왕국",
+    "rarity": "UR",
+    "element": "물",
+    "evolution": 5,
+    "evolution_total": 5,
+    "attack": 935,
+    "defense": 730,
+    "hp": 5200,
+    "speed": 835,
+    "skills": [
+      "파도 소환",
+      "해류의 보호막"
+    ],
+    "image": "assets/monsters/027.webp"
+  },
+  {
+    "id": "028",
+    "name": "별싹",
+    "rarity": "N",
+    "element": "기계",
+    "evolution": 1,
+    "evolution_total": 4,
+    "attack": 90,
+    "defense": 55,
+    "hp": 470,
+    "speed": 105,
+    "skills": [
+      "별빛 추진",
+      "광선 충전"
+    ],
+    "image": "assets/monsters/028.webp"
+  },
+  {
+    "id": "029",
+    "name": "별빛 캡슐",
+    "rarity": "R",
+    "element": "기계",
+    "evolution": 2,
+    "evolution_total": 4,
+    "attack": 205,
+    "defense": 170,
+    "hp": 950,
+    "speed": 205,
+    "skills": [
+      "별빛 추진",
+      "광선 충전"
+    ],
+    "image": "assets/monsters/029.webp"
+  },
+  {
+    "id": "030",
+    "name": "빛의 로켓",
+    "rarity": "SR",
+    "element": "기계",
+    "evolution": 3,
+    "evolution_total": 4,
+    "attack": 425,
+    "defense": 290,
+    "hp": 2010,
+    "speed": 390,
+    "skills": [
+      "별빛 추진",
+      "광선 충전"
+    ],
+    "image": "assets/monsters/030.webp"
+  },
+  {
+    "id": "031",
+    "name": "황금 코브라선",
+    "rarity": "UR",
+    "element": "기계",
+    "evolution": 4,
+    "evolution_total": 4,
+    "attack": 935,
+    "defense": 730,
+    "hp": 5200,
+    "speed": 835,
+    "skills": [
+      "별빛 추진",
+      "광선 충전"
+    ],
+    "image": "assets/monsters/031.webp"
+  },
+  {
+    "id": "032",
+    "name": "불꽃방패",
+    "rarity": "N",
+    "element": "불",
+    "evolution": 1,
+    "evolution_total": 4,
+    "attack": 85,
+    "defense": 55,
+    "hp": 460,
+    "speed": 100,
+    "skills": [
+      "불꽃 회오리",
+      "화염 방벽"
+    ],
+    "image": "assets/monsters/032.webp"
+  },
+  {
+    "id": "033",
+    "name": "이중불꽃",
+    "rarity": "R",
+    "element": "불",
+    "evolution": 2,
+    "evolution_total": 4,
+    "attack": 205,
+    "defense": 165,
+    "hp": 950,
+    "speed": 205,
+    "skills": [
+      "불꽃 회오리",
+      "화염 방벽"
+    ],
+    "image": "assets/monsters/033.webp"
+  },
+  {
+    "id": "034",
+    "name": "화염기사",
+    "rarity": "SR",
+    "element": "불",
+    "evolution": 3,
+    "evolution_total": 4,
+    "attack": 420,
+    "defense": 290,
+    "hp": 2010,
+    "speed": 390,
+    "skills": [
+      "불꽃 회오리",
+      "화염 방벽"
+    ],
+    "image": "assets/monsters/034.webp"
+  },
+  {
+    "id": "035",
+    "name": "불꽃도시왕",
+    "rarity": "UR",
+    "element": "불",
+    "evolution": 4,
+    "evolution_total": 4,
+    "attack": 935,
+    "defense": 725,
+    "hp": 5190,
+    "speed": 865,
+    "skills": [
+      "불꽃 회오리",
+      "화염 방벽"
+    ],
+    "image": "assets/monsters/035.webp"
+  }
+]
