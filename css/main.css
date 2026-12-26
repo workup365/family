@@ -14,3 +14,18 @@
 /* 29-3 개인 공부계획: 기존 카드 스타일 유지 */
 .study-plan{margin-top:12px;padding:12px;background:#f8f6fb;border-radius:16px}.study-row{display:grid;grid-template-columns:24px minmax(0,1fr) minmax(0,1fr) auto;align-items:center;gap:6px;margin:8px 0}.study-row input{min-width:0;width:100%;margin:0;padding:8px;font-size:14px}.study-row input[type=checkbox]{width:20px;height:20px;accent-color:#83bea9}.study-row button{padding:7px;font-size:12px}.study-plan>button{margin-top:8px}.study-plan .mission-check{min-height:44px;font-size:15px}#missionList h3{margin:20px 2px 8px;color:#76618e}
 @media(max-width:440px){.study-row{grid-template-columns:24px minmax(0,1fr) auto}.study-row input:nth-child(3){grid-column:2;grid-row:2}.study-row button{grid-column:3;grid-row:1 / span 2}}
+
+/* 29-4 필수/선택 미션 탭 */
+.mission-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mission-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:83px;border:2px solid transparent;border-radius:17px;padding:10px 6px;transition:background .15s,border-color .15s}
+.mission-tab-required{background:#eff8f3;color:#346e5b}
+.mission-tab-optional{background:#f5effb;color:#76559f}
+.mission-tab-required[aria-pressed=true]{background:#d9f0e6;border-color:#83bea9}
+.mission-tab-optional[aria-pressed=true]{background:#eaddf7;border-color:#b59ad4}
+.mission-tab:focus-visible{outline:3px solid #62547d;outline-offset:2px}
+.mission-tab-label{font-size:15px;font-weight:700}
+.mission-tab-count{font-size:23px;font-weight:800;line-height:1.25;font-variant-numeric:tabular-nums}
+.mission-all-clear{margin:13px 0 0;padding:12px 8px;background:#f0faf4;color:#346e5b;font-weight:750;text-align:center;border-radius:14px;line-height:1.5}
+.mission-tab-panel{min-width:0}
+@media(max-width:350px){.mission-tabs{gap:6px}.mission-tab-count{font-size:20px}.mission-tab-label{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.mission-tab{transition:none}}
