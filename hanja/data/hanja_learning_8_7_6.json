@@ -21,11 +21,10 @@
     }
   ],
   "sources": [
-    "https://www.hanja.ne.kr/apply/info01.asp",
+    "https://www.hanja.ne.kr/jupsu/jupsu07_01.asp",
+    "https://hanjaabcd.com/gradeallpage/",
     "https://hanja.study/8",
-    "https://hanjaro.myosu.app/kgh/7/",
-    "https://hanja.study/6",
-    "https://hanja.lab24.me/kta/guide/6/"
+    "https://hanja.study/6"
   ],
   "characters": [
     {
@@ -48,6 +47,9 @@
         "U4E03",
         "U4E8C",
         "U4EBA"
+      ],
+      "acceptedMeanings": [
+        "아홉"
       ]
     },
     {
@@ -70,6 +72,9 @@
         "U6771",
         "U9580",
         "U5357"
+      ],
+      "acceptedMeanings": [
+        "쇠"
       ]
     },
     {
@@ -92,6 +97,9 @@
         "U6771",
         "U91D1",
         "U9580"
+      ],
+      "acceptedMeanings": [
+        "남녘"
       ]
     },
     {
@@ -114,12 +122,16 @@
         "U5F1F",
         "U6771",
         "U897F"
+      ],
+      "acceptedMeanings": [
+        "사내",
+        "남자"
       ]
     },
     {
       "id": "U5973",
       "hanja": "女",
-      "meaning": "계집",
+      "meaning": "여자",
       "reading": "녀",
       "grade": 8,
       "strokes": 3,
@@ -137,6 +149,10 @@
         "U4E09",
         "U571F",
         "U5B50"
+      ],
+      "acceptedMeanings": [
+        "여자",
+        "계집"
       ]
     },
     {
@@ -159,6 +175,9 @@
         "U91D1",
         "U9580",
         "U5357"
+      ],
+      "acceptedMeanings": [
+        "동녘"
       ]
     },
     {
@@ -182,12 +201,15 @@
         "U4E94",
         "U65E5",
         "U6708"
+      ],
+      "acceptedMeanings": [
+        "여섯"
       ]
     },
     {
       "id": "U6BCD",
       "hanja": "母",
-      "meaning": "어미",
+      "meaning": "어머니",
       "reading": "모",
       "grade": 8,
       "strokes": 5,
@@ -204,6 +226,10 @@
         "U5144",
         "U5317",
         "U56DB"
+      ],
+      "acceptedMeanings": [
+        "어머니",
+        "어미"
       ]
     },
     {
@@ -226,6 +252,9 @@
         "U4E94",
         "U516D",
         "U65E5"
+      ],
+      "acceptedMeanings": [
+        "나무"
       ]
     },
     {
@@ -248,12 +277,15 @@
         "U6771",
         "U91D1",
         "U5357"
+      ],
+      "acceptedMeanings": [
+        "문"
       ]
     },
     {
       "id": "U7236",
       "hanja": "父",
-      "meaning": "아비",
+      "meaning": "아버지",
       "reading": "부",
       "grade": 8,
       "strokes": 4,
@@ -270,6 +302,10 @@
         "U4E94",
         "U516D",
         "U65E5"
+      ],
+      "acceptedMeanings": [
+        "아버지",
+        "아비"
       ]
     },
     {
@@ -292,6 +328,9 @@
         "U5144",
         "U56DB",
         "U6BCD"
+      ],
+      "acceptedMeanings": [
+        "북녘"
       ]
     },
     {
@@ -314,6 +353,9 @@
         "U5144",
         "U5317",
         "U6BCD"
+      ],
+      "acceptedMeanings": [
+        "넉"
       ]
     },
     {
@@ -336,6 +378,9 @@
         "U571F",
         "U5973",
         "U5B50"
+      ],
+      "acceptedMeanings": [
+        "석"
       ]
     },
     {
@@ -358,6 +403,9 @@
         "U5144",
         "U5317",
         "U56DB"
+      ],
+      "acceptedMeanings": [
+        "서녘"
       ]
     },
     {
@@ -380,6 +428,9 @@
         "U4E94",
         "U516D",
         "U65E5"
+      ],
+      "acceptedMeanings": [
+        "물"
       ]
     },
     {
@@ -402,6 +453,9 @@
         "U4E03",
         "U4E5D",
         "U4E8C"
+      ],
+      "acceptedMeanings": [
+        "열"
       ]
     },
     {
@@ -424,6 +478,9 @@
         "U516D",
         "U65E5",
         "U6708"
+      ],
+      "acceptedMeanings": [
+        "다섯"
       ]
     },
     {
@@ -446,6 +503,9 @@
         "U4E94",
         "U516D",
         "U65E5"
+      ],
+      "acceptedMeanings": [
+        "달"
       ]
     },
     {
@@ -468,6 +528,9 @@
         "U4E03",
         "U4E5D",
         "U4EBA"
+      ],
+      "acceptedMeanings": [
+        "두"
       ]
     },
     {
@@ -490,6 +553,9 @@
         "U4E03",
         "U4E5D",
         "U4E8C"
+      ],
+      "acceptedMeanings": [
+        "사람"
       ]
     },
     {
@@ -512,6 +578,9 @@
         "U4E94",
         "U516D",
         "U6708"
+      ],
+      "acceptedMeanings": [
+        "날"
       ]
     },
     {
@@ -534,6 +603,9 @@
         "U4E03",
         "U4E5D",
         "U4E8C"
+      ],
+      "acceptedMeanings": [
+        "한"
       ]
     },
     {
@@ -556,6 +628,9 @@
         "U4E09",
         "U571F",
         "U5973"
+      ],
+      "acceptedMeanings": [
+        "아들"
       ]
     },
     {
@@ -578,6 +653,9 @@
         "U7537",
         "U6771",
         "U897F"
+      ],
+      "acceptedMeanings": [
+        "아우"
       ]
     },
     {
@@ -600,6 +678,9 @@
         "U4E5D",
         "U4E8C",
         "U4EBA"
+      ],
+      "acceptedMeanings": [
+        "일곱"
       ]
     },
     {
@@ -622,6 +703,9 @@
         "U4E09",
         "U5973",
         "U5B50"
+      ],
+      "acceptedMeanings": [
+        "흙"
       ]
     },
     {
@@ -644,12 +728,15 @@
         "U4E03",
         "U4E5D",
         "U4E8C"
+      ],
+      "acceptedMeanings": [
+        "여덟"
       ]
     },
     {
       "id": "U5144",
       "hanja": "兄",
-      "meaning": "형",
+      "meaning": "맏",
       "reading": "형",
       "grade": 8,
       "strokes": 5,
@@ -666,6 +753,10 @@
         "U5317",
         "U56DB",
         "U6BCD"
+      ],
+      "acceptedMeanings": [
+        "맏",
+        "형"
       ]
     },
     {
@@ -688,6 +779,9 @@
         "U4E94",
         "U516D",
         "U65E5"
+      ],
+      "acceptedMeanings": [
+        "불"
       ]
     },
     {
@@ -710,6 +804,9 @@
         "U5E74",
         "U897F",
         "U5144"
+      ],
+      "acceptedMeanings": [
+        "강"
       ]
     },
     {
@@ -732,6 +829,9 @@
         "U4E09",
         "U4E0A",
         "U4E0B"
+      ],
+      "acceptedMeanings": [
+        "입"
       ]
     },
     {
@@ -754,6 +854,9 @@
         "U4E2D",
         "U4E94",
         "U516D"
+      ],
+      "acceptedMeanings": [
+        "안"
       ]
     },
     {
@@ -777,6 +880,9 @@
         "U6C5F",
         "U897F",
         "U5144"
+      ],
+      "acceptedMeanings": [
+        "해"
       ]
     },
     {
@@ -799,6 +905,9 @@
         "U4E09",
         "U4E0A",
         "U4E0B"
+      ],
+      "acceptedMeanings": [
+        "큰"
       ]
     },
     {
@@ -821,6 +930,9 @@
         "U5144",
         "U51FA",
         "U5317"
+      ],
+      "acceptedMeanings": [
+        "눈"
       ]
     },
     {
@@ -843,12 +955,15 @@
         "U5144",
         "U51FA",
         "U5317"
+      ],
+      "acceptedMeanings": [
+        "흰"
       ]
     },
     {
       "id": "U5C71",
       "hanja": "山",
-      "meaning": "메",
+      "meaning": "뫼",
       "reading": "산",
       "grade": 7,
       "strokes": 3,
@@ -865,6 +980,11 @@
         "U4E09",
         "U4E0A",
         "U4E0B"
+      ],
+      "acceptedMeanings": [
+        "뫼",
+        "메",
+        "산"
       ]
     },
     {
@@ -887,6 +1007,9 @@
         "U4E09",
         "U4E0B",
         "U53E3"
+      ],
+      "acceptedMeanings": [
+        "위"
       ]
     },
     {
@@ -909,6 +1032,9 @@
         "U4E09",
         "U4E0A",
         "U4E0B"
+      ],
+      "acceptedMeanings": [
+        "작을"
       ]
     },
     {
@@ -931,6 +1057,9 @@
         "U4E2D",
         "U4E94",
         "U5167"
+      ],
+      "acceptedMeanings": [
+        "손"
       ]
     },
     {
@@ -953,6 +1082,9 @@
         "U5144",
         "U51FA",
         "U5317"
+      ],
+      "acceptedMeanings": [
+        "바깥"
       ]
     },
     {
@@ -975,6 +1107,9 @@
         "U5144",
         "U51FA",
         "U5317"
+      ],
+      "acceptedMeanings": [
+        "오른"
       ]
     },
     {
@@ -997,6 +1132,9 @@
         "U4E03",
         "U4E5D",
         "U4E8C"
+      ],
+      "acceptedMeanings": [
+        "들"
       ]
     },
     {
@@ -1019,6 +1157,9 @@
         "U5F1F",
         "U7537",
         "U5E74"
+      ],
+      "acceptedMeanings": [
+        "발"
       ]
     },
     {
@@ -1041,6 +1182,9 @@
         "U5144",
         "U51FA",
         "U5317"
+      ],
+      "acceptedMeanings": [
+        "왼"
       ]
     },
     {
@@ -1063,6 +1207,9 @@
         "U4E94",
         "U5167",
         "U516D"
+      ],
+      "acceptedMeanings": [
+        "가운데"
       ]
     },
     {
@@ -1085,6 +1232,9 @@
         "U6771",
         "U91D1",
         "U9580"
+      ],
+      "acceptedMeanings": [
+        "푸를"
       ]
     },
     {
@@ -1107,6 +1257,9 @@
         "U5144",
         "U5317",
         "U53F3"
+      ],
+      "acceptedMeanings": [
+        "날"
       ]
     },
     {
@@ -1129,6 +1282,9 @@
         "U4E09",
         "U4E0A",
         "U53E3"
+      ],
+      "acceptedMeanings": [
+        "아래"
       ]
     },
     {
@@ -1151,6 +1307,9 @@
         "U4E2D",
         "U4E94",
         "U5167"
+      ],
+      "acceptedMeanings": [
+        "개"
       ]
     },
     {
@@ -1173,6 +1332,9 @@
         "U4E09",
         "U4E0A",
         "U4E0B"
+      ],
+      "acceptedMeanings": [
+        "몸"
       ]
     },
     {
@@ -1189,12 +1351,16 @@
         }
       ],
       "acceptedReadings": [
-        "림"
+        "림",
+        "임"
       ],
       "distractorIds": [
         "U6771",
         "U91D1",
         "U9580"
+      ],
+      "acceptedMeanings": [
+        "수풀"
       ]
     },
     {
@@ -1217,6 +1383,9 @@
         "U5357",
         "U9B5A",
         "U6771"
+      ],
+      "acceptedMeanings": [
+        "말"
       ]
     },
     {
@@ -1228,8 +1397,8 @@
       "strokes": 6,
       "examples": [
         {
-          "hanja": "名字",
-          "reading": "명자"
+          "hanja": "姓名",
+          "reading": "성명"
         }
       ],
       "acceptedReadings": [
@@ -1239,6 +1408,9 @@
         "U5E74",
         "U6C5F",
         "U897F"
+      ],
+      "acceptedMeanings": [
+        "이름"
       ]
     },
     {
@@ -1261,6 +1433,9 @@
         "U5E74",
         "U6C5F",
         "U897F"
+      ],
+      "acceptedMeanings": [
+        "일백"
       ]
     },
     {
@@ -1283,6 +1458,9 @@
         "U5144",
         "U51FA",
         "U5317"
+      ],
+      "acceptedMeanings": [
+        "날"
       ]
     },
     {
@@ -1305,6 +1483,9 @@
         "U5144",
         "U51FA",
         "U5317"
+      ],
+      "acceptedMeanings": [
+        "돌"
       ]
     },
     {
@@ -1327,6 +1508,9 @@
         "U5E74",
         "U6C5F",
         "U897F"
+      ],
+      "acceptedMeanings": [
+        "먼저"
       ]
     },
     {
@@ -1349,6 +1533,9 @@
         "U6771",
         "U91D1",
         "U9580"
+      ],
+      "acceptedMeanings": [
+        "성씨"
       ]
     },
     {
@@ -1371,6 +1558,9 @@
         "U4E2D",
         "U4E94",
         "U5167"
+      ],
+      "acceptedMeanings": [
+        "마음"
       ]
     },
     {
@@ -1393,6 +1583,9 @@
         "U5E74",
         "U6C5F",
         "U897F"
+      ],
+      "acceptedMeanings": [
+        "양"
       ]
     },
     {
@@ -1404,8 +1597,8 @@
       "strokes": 11,
       "examples": [
         {
-          "hanja": "金魚",
-          "reading": "금어"
+          "hanja": "魚類",
+          "reading": "어류"
         }
       ],
       "acceptedReadings": [
@@ -1415,6 +1608,9 @@
         "U99AC",
         "U5357",
         "U6771"
+      ],
+      "acceptedMeanings": [
+        "물고기"
       ]
     },
     {
@@ -1437,6 +1633,9 @@
         "U5144",
         "U51FA",
         "U5317"
+      ],
+      "acceptedMeanings": [
+        "구슬"
       ]
     },
     {
@@ -1459,6 +1658,9 @@
         "U4E2D",
         "U4E94",
         "U5167"
+      ],
+      "acceptedMeanings": [
+        "소"
       ]
     },
     {
@@ -1481,6 +1683,9 @@
         "U5E74",
         "U6C5F",
         "U897F"
+      ],
+      "acceptedMeanings": [
+        "귀"
       ]
     },
     {
@@ -1503,6 +1708,9 @@
         "U5E74",
         "U6C5F",
         "U897F"
+      ],
+      "acceptedMeanings": [
+        "땅"
       ]
     },
     {
@@ -1525,6 +1733,9 @@
         "U4E09",
         "U4E0A",
         "U4E0B"
+      ],
+      "acceptedMeanings": [
+        "내"
       ]
     },
     {
@@ -1547,6 +1758,9 @@
         "U4E09",
         "U4E0A",
         "U4E0B"
+      ],
+      "acceptedMeanings": [
+        "일천"
       ]
     },
     {
@@ -1569,6 +1783,9 @@
         "U4E2D",
         "U4E94",
         "U5167"
+      ],
+      "acceptedMeanings": [
+        "하늘"
       ]
     }
   ]
