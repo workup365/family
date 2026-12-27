@@ -45,7 +45,7 @@ export function setupCards({db,rpc,getActive,getFamilyId}){
  tile.onclick=()=>{$('modules').hidden=true;page.hidden=false;refresh();};tile.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tile.click();}};
  $('cardBack').onclick=close;$('cardRefresh').onclick=refresh;
  async function renderDaily(target,{family,member,isCurrent,stillCurrent}){
-  if(!isCurrent||getActive()?.member_type==='PARENT')return;
+  if(!isCurrent)return;
   const block=node('section',null,'daily-pack');let pending=false;
   try{
    const args={p_family_id:family,p_member_id:member};

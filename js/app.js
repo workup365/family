@@ -1,5 +1,5 @@
 import {setupMissions} from './missions.js?v=301a';
-import {setupCards} from './cards.js?v=301a';
+import {setupCards} from './cards.js?v=301b';
 import {db,rpc} from './api.js';
 const $=id=>document.getElementById(id);let context=null,active=null, generation=0;
 // 가족 선택 및 공동 미션 참여자 표시 순서만 변경 (ID·권한·DB 유지).
