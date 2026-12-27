@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "몬스터 코어 3D",
+  "short_name": "몬스터 코어",
+  "description": "나만의 몬스터를 모아 탐험하고 대련하는 3D 게임",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1420",
+  "theme_color": "#101d29",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
